@@ -2,7 +2,7 @@
 Contributors: jdbg
 Tags: maintenance mode, private site, coming soon, preview, access control
 Requires at least: 5.7
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 8.0
 Stable tag: 1.0.5
 License: GPLv2 or later
