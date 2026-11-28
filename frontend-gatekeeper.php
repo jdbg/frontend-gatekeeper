@@ -1,13 +1,13 @@
 <?php
 /**
  * Plugin Name:       Frontend Gatekeeper
- * Plugin URI:        https://hwp.bg/frontend-gatekeeper/
+ * Plugin URI:        https://jdbg.com/frontend-gatekeeper/
  * Description:       Hides the public frontend unless a configured URL parameter is present, then keeps that parameter on same-site links.
- * Version:           1.0.5
+ * Version:           1.0.6
  * Requires at least: 5.7
  * Requires PHP:      8.0
  * Author:            Jordan Hlebarov
- * Author URI:        https://hwp.bg
+ * Author URI:        https://jdbg.com/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       frontend-gatekeeper
@@ -92,11 +92,11 @@ final class Fronga_Plugin {
 
 		$handle = 'fronga-admin';
 
-		wp_register_style( $handle, false, [], '1.0.5' );
+		wp_register_style( $handle, false, [], '1.0.6' );
 		wp_enqueue_style( $handle );
 		wp_add_inline_style( $handle, $this->admin_inline_css() );
 
-		wp_register_script( $handle, false, [], '1.0.5', true );
+		wp_register_script( $handle, false, [], '1.0.6', true );
 		wp_enqueue_script( $handle );
 
 		$data = sprintf(
@@ -418,7 +418,7 @@ final class Fronga_Plugin {
 		}
 
 		$handle = 'fronga-frontend';
-		wp_register_script( $handle, false, [], '1.0.5', true );
+		wp_register_script( $handle, false, [], '1.0.6', true );
 		wp_enqueue_script( $handle );
 
 		$data = sprintf(

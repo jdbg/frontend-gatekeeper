@@ -41,8 +41,8 @@ msgstr "Йордан Хлебаров"
 
 #. Author URI of the plugin
 #: frontend-gatekeeper.php
-msgid "https://hwp.bg"
-msgstr "https://hwp.bg"
+msgid "https://jdbg.com/"
+msgstr "https://jdbg.com/"
 
 #: frontend-gatekeeper.php:76
 #: frontend-gatekeeper.php:282

@@ -2,9 +2,14 @@
 
 All notable changes to Frontend Gatekeeper are documented in this file.
 
-## 1.0.5 - 2026-07-17
+## 1.0.6 - 2026-11-28
 
+- Tested up to WordPress 7.2.
 - Added `fronga_append_access_param()` and a matching `fronga_append_access_param` filter so other plugins can tag any URL with the access parameter directly, without needing the current request to already be authorized. Intended for plugins that hand out this site's own links to external tools or agents.
+
+## 1.0.5 - 2026-07-31
+
+- Updated Plugin URI and Author URI to https://jdbg.com/.
 
 ## 1.0.4 - 2026-05-23
 

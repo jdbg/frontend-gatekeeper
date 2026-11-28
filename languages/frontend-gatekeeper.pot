@@ -39,7 +39,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: frontend-gatekeeper.php
-msgid "https://hwp.bg"
+msgid "https://jdbg.com/"
 msgstr ""
 
 #: frontend-gatekeeper.php:76
