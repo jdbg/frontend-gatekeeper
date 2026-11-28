@@ -1,0 +1,26 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build and publish release zip
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Build dist zip
+        run: mkdir -p dist && git archive --format=zip --prefix=frontend-gatekeeper/ -o dist/frontend-gatekeeper.zip HEAD
+
+      - name: Attach zip to GitHub Release
+        uses: softprops/action-gh-release@v3
+        with:
+          files: dist/frontend-gatekeeper.zip
+          generate_release_notes: true
